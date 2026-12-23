@@ -40,7 +40,6 @@ npm run test:run     # vitest run (unit tests)
 npm run check        # verify + test:run + playwright e2e  (full local gate)
 npm run test:e2e     # playwright only (runs against `wrangler dev` via the preview server)
 
-npm run deps         # npm-check-updates (report)
 npm run nuke         # rm node_modules + lockfile + .next + out, reinstall
 npm run diagrams     # render docs/diagrams/*.dot → PNG (needs Graphviz)
 ```
